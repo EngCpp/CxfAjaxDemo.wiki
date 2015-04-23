@@ -1,9 +1,9 @@
-Welcome to the CxfAjaxDemo wiki!
+Welcome to the CxfAjaxDemo wiki!<br>
 
 
-Esta e' uma aplicação em dois módulos, NetShoes (WebService) e NetShoesModulo (ORM)
+Esta e' uma aplicação em dois módulos, NetShoes (WebService) e NetShoesModulo (ORM)<br>
 
-A aplicação e' apenas uma demonstração da utilização de apache CxF usado para criar serviços web nos protocolos SOAP e JSON.
+A aplicação e' apenas uma demonstração da utilização de apache CxF usado para criar serviços web nos protocolos SOAP e JSON.<br><br>
 
 A pasta Client contem uma pagina para acesso ao serviços json:<br>
   index.html<br> 
@@ -20,24 +20,24 @@ a ordem de importação deve ser :<br>
  5 - CEP-DADOS.sql<br>
 
 
-Building:
-    Maven 3.2.5
+Building:<br>
+    Maven 3.2.5<br>
 
-Arquitetura :
+Arquitetura :<br>
     Hibernate 4.0.1.Final,<br>
     Spring 3.0.5,<br> 
     CxF 2.7.13<br>
 
-Data Base:
+Data Base:<br>
     PostgreSQL 9.4.0<br>
 
-Servidor de Aplicação:
+Servidor de Aplicação:<br>
     GlassFish 4<br>
 
-OS:
+OS:<br>
    Ubuntu 14 - 64 bits<br>
 
-IDE:
+IDE:<br>
    NetBeans 8.0.2<br>
 
     
