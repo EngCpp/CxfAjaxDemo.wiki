@@ -11,6 +11,15 @@ A pasta Client contem uma pagina para acesso ao serviços json:
   /js/jquery-1.11.0.min.js
 
 
+A pasta Database contem o banco de dados de CEP - desatualizado... of course.. 
+a ordem de importação deve ser :
+ 1 - CEP-ESQUEMA.sql
+ 2 - ESTADO.sql
+ 3 - Cidade.sql
+ 4 - Bairro.sql
+ 5 - CEP-DADOS.sql
+
+
 Building:
     Maven 3.2.5
 
