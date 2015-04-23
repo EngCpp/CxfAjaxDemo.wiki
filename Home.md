@@ -1,7 +1,7 @@
 Welcome to the CxfAjaxDemo wiki!
 
 
-Esta e' uma aplicação em dois módulos, NetShoes (WebService) e NetShoesModulo (Data Base)
+Esta e' uma aplicação em dois módulos, NetShoes (WebService) e NetShoesModulo (ORM)
 
 A aplicação e' apenas uma demonstração da utilização de apache CxF usado para criar serviços web nos protocolos SOAP e JSON.
 
